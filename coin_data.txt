@@ -1,0 +1,50 @@
+: 
+Internet Computer: $5.16
+Kaspa: $0.098749
+Ethereum Classic: $16.89
+Aave: $169.97
+: 
+Algorand: $0.230789
+Cronos: $0.092449
+Polygon Ecosystem Token: $0.245623
+Render: $4.43
+VeChain: $0.027671
+Ethena: $0.351483
+: 
+Sonic: $0.534450
+Cosmos: $4.45
+Filecoin: $2.77
+Worldcoin: $1.125037
+First Digital USD: $0.998523
+Jito Staked SOL: $180.78
+: 
+Bonk: $0.00002055
+Arbitrum: $0.343741
+Celestia: $2.94
+Fantom: $0.532691
+Stacks: $0.879440
+KuCoin Token: $10.61
+Jupiter Exchange Token: $0.474823
+: 
+: 
+: 
+Solv Protocol solvBTC: $95,043.52
+Story: $4.07
+Binance Staked SOL: $158.25
+: 
+BitTensor: $0.016972
+: 
+Immutable X: $0.592459
+Near Protocol: $2.57
+OFFICIAL TRUMP: $15.00
+sUSDS: $0.997734
+Mantle: $0.737329
+Gatechain Token: $22.48
+Artificial Superintelligence Alliance: $0.720932
+Fasttoken: $4.29
+Maker: $1,500.88
+Optimism: $0.788425
+Fartcoin: $1.157897
+Raydium: $2.97
+Curve DAO Token: $0.666590
+: 
